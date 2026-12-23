@@ -8,7 +8,7 @@ import pandas as pd
 
 HERE = Path(__file__).parent
 SOURCE = HERE / "بيانات_الطلبة_المستجدين.xlsx"
-OUTPUT = HERE / "dashboard.html"
+OUTPUT = HERE / "index.html"
 COLUMNS = ["اسم الطالب/الطالبة", "الرقم الجامعي", "الكلية", "هل استلم البطاقة الجامعية؟"]
 
 TEMPLATE = r"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
